@@ -16,8 +16,7 @@ Next, start installing Apache and input some command: <br>
 `$ sudo systemctl stop firewalld //stop firewall`<br>
 `$ sudo setenforce 0 //disable selinux`<br>
 
-You should be able to check your website by typing your IPv6 as a link `[2001:b400:e709:1a8:c6bd:6145:d4b5:911b	 
-]` . If you can access it then you can sign in at [dynv6](https://dynv6.com/) and create your domain name. 
+You should be able to check your website by typing your IPv6 as a link `[2001:b400:e709:1a8:c6bd:6145:d4b5:911b]` . If you can access it then you can sign in at [dynv6](https://dynv6.com/) and create your domain name. 
 
 ![](https://github.com/Selesfia/Linux3/blob/main/3.png)
 
