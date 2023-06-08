@@ -1,9 +1,14 @@
 # Docker
 
-## Host Website Using Docker
-1. `$ docker pull httpd` //pull httpd to docker
-2. `$ netstat -tunlp | grep 8000` //check whether there is someone using port 8000, if someone already uses it, then you can not use it anymore
-3. `$ docker run -d -p 8000:80 -v /home/user/myweb:/var/www/html --name web1 centos:web /usr/sbin/apachectl -DFOREGROUND` 
+1. `$ systemctl start docker` //pull httpd to docker
+2. `$ docker run -d  centos:0.01 /usr/sbin/apachectl -D FOREGROUND` 
+3. `$ netstat -tunlp | grep 8080` 
+4. `$ docker run -d -p 8080:80 centos:0.01 /usr/sbin/apachectl -D FOREGROUND `
+5. `$ docker ps`
+![](https://github.com/Selesfia/Linux3/blob/main/22.png) <br>
+
+Host Website
+
 
 To create multiple websites
 ```
