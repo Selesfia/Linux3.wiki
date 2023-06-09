@@ -46,6 +46,3 @@ Give permission `$ sudo chmod +x /usr/local/bin/docker-compose` <br>
 `docker-compose down` <br>
 `docker -a` <br>
 `docker rm -f docker ps -a -q` <br>
-
-
-
