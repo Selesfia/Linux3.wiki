@@ -11,4 +11,4 @@
 * [Week11](https://github.com/Selesfia/Linux3/wiki/Week11) <br>
 * [Week12](https://github.com/Selesfia/Linux3/wiki/Week12) <br>
 * [Week13](https://github.com/Selesfia/Linux3/wiki/Week13) <br>
-* [Week14(https://github.com/Selesfia/Linux3/wiki/Week14) <br>
+* [Week14](https://github.com/Selesfia/Linux3/wiki/Week14) <br>
